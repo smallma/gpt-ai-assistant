@@ -1,6 +1,6 @@
 import {
   afterEach, beforeEach, expect, test,
-} from '@jest/globals';
+} from 'vitest';
 import {
   getPrompt, handleEvents, removePrompt, printHistories,
 } from '../app/index.js';

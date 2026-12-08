@@ -1,6 +1,6 @@
 import {
   afterEach, beforeEach, expect, test,
-} from '@jest/globals';
+} from 'vitest';
 import { handleEvents, getPrompt, removePrompt } from '../app/index.js';
 import { COMMAND_BOT_DRAW } from '../app/commands/index.js';
 import {

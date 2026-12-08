@@ -3,7 +3,7 @@ import {
   beforeEach,
   expect,
   test,
-} from '@jest/globals';
+} from 'vitest';
 import { getPrompt, handleEvents, removePrompt } from '../app/index.js';
 import { COMMAND_SYS_COMMAND } from '../app/commands/index.js';
 import { createEvents, TIMEOUT, MOCK_USER_01 } from './utils.js';
